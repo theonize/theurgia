@@ -16,9 +16,9 @@
       <h1>Theurgia</h1>
       <p class="subtitle">Gospel-aligned Biblical mysticism</p>
       <p class="lede">
-        An honest, Christ-centered assessment, through systematic Biblical theology,
-        of music, relics, the sacraments, human agency, prayer, manifestation,
-        meditation, contemplative silence, and incantation-like practices.
+        What can we expect to experience of God? Follow six questions through
+        Scripture as we explore prayer, spiritual gifts, manifestation, silence
+        and the life we share in Christ.
       </p>
       <a class="button" href="#reader">Begin the outline</a>
     </header>
@@ -59,7 +59,7 @@
 
       <article class="chapter-card">
         <p class="chapter-kicker" id="chapter-kicker">Preface</p>
-        <h2 id="chapter-title">Why this book exists</h2>
+        <h2 id="chapter-title" tabindex="-1">Why this book exists</h2>
         <p id="chapter-summary"></p>
 
         <section class="chapter-section">
@@ -67,26 +67,39 @@
           <ul id="chapter-passages" class="passages"></ul>
         </section>
 
+        <section id="study" class="chapter-section" aria-labelledby="study-title">
+          <h3 id="study-title">Six questions for discernment</h3>
+          <dl id="study-pairs" class="study-pairs"></dl>
+        </section>
+
+        <section id="comparison" class="chapter-section" hidden>
+          <h3><label for="question-picker">Follow one question through the book</label></h3>
+          <select id="question-picker"></select>
+          <p id="comparison-question"></p>
+          <dl id="comparison-pairs" class="study-pairs"></dl>
+        </section>
+
         <section class="chapter-section didactic">
-          <h3>Exegetical / didactic notes</h3>
+          <h3>Teaching notes</h3>
           <ul id="chapter-didactic"></ul>
         </section>
 
         <section class="chapter-section">
-          <h3>Core questions</h3>
+          <h3>For discussion</h3>
           <ul id="chapter-questions"></ul>
         </section>
 
         <section class="chapter-section">
-          <h3>Interactive elements</h3>
+          <h3>Study activities and proposals</h3>
           <ul id="chapter-interactions"></ul>
         </section>
 
         <section id="discernment-tool" class="chapter-section tool" hidden>
           <h3>Discernment rubric</h3>
           <p class="tool-intro">
-            Score a practice against the rule, then take the recommendation as a
-            starting point to test with your church.
+            Describe a practice in its setting, including any promises a teacher makes.
+            Use “Unsure” when you lack evidence. A “No” on Christ, Scripture or
+            love rules out the practice as described. Discuss the reasons with your church.
           </p>
           <label class="tool-field" for="discernment-practice">Practice under review</label>
           <input
