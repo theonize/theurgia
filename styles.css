@@ -148,6 +148,7 @@ button:hover {
 }
 
 .chapter-card h2 {
+  scroll-margin-top: 5.5rem;
   font-size: clamp(2rem, 5vw, 4rem);
   line-height: 1;
   margin: 0 0 1rem;
@@ -207,6 +208,7 @@ button:hover {
 }
 
 .criterion {
+  min-width: 0;
   border: 1px solid var(--line);
   border-radius: 16px;
   margin: 0;
@@ -271,6 +273,7 @@ button:hover {
   border-left-color: #2f7d32;
 }
 
+.result[data-state="uncertain"],
 .result[data-state="revise"],
 .result[data-state="pause"] {
   border-left-color: #b8860b;
@@ -413,5 +416,40 @@ footer {
     position: sticky;
     top: 0.5rem;
     z-index: 5;
+  }
+}
+
+.study-pairs dt {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.study-pairs dd {
+  margin: 0.2rem 0 1.1rem;
+}
+
+#question-picker {
+  background: var(--paper);
+  border: 1px solid var(--accent);
+  border-radius: 0.6rem;
+  color: var(--ink);
+  font: inherit;
+  max-width: 100%;
+  padding: 0.55rem;
+  white-space: normal;
+}
+
+@media (max-width: 600px) {
+  .reader {
+    padding-inline: 0.7rem;
+  }
+
+  .toc, .chapter-card, #toc-current {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .chapter-actions button {
+    padding-inline: 0.8rem;
   }
 }
