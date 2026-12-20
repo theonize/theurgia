@@ -1,21 +1,25 @@
 # [Theurgia](https://theonize.github.io/theurgia)
 
-Gospel-aligned Biblical mysticism.
-"Mysticism" is a profoundly uncomfortable topic for Bible-believing Christians- rightly so.
-There is powerful spiritual technology available to us which, with even an ounce of pride, can push us into darkness.
-But we cannot simultaneously hold certain miracles and deny others. 
-We accept the virgin birth of our Lord and deny the daily miracles that save and sustain us.
-Wen must take seriously the inherent spiritual power our world.
+What can a human being actually do? We imagine, choose, speak and make things.
+We also pray for mountains to move. When Peter tells a man to walk and then
+denies that his own power healed him, how do we take both claims seriously?
+
+*Theurgia* examines the temptation to treat spiritual life as a technology.
+Through his death and resurrection Christ brings us to the Father. The Spirit
+works in us and through us for the good of others. What does that give us
+grounds to ask for, to attempt, and to promise a suffering neighbor?
 
 ----
 
 Theurgia is an interactive book for an honest, Christ-centered assessment, via systematic Biblical theology, of mystical topics and adjacent spiritual practices:
+- the image of God, human agency and secondary causation
 - music and formation
 - the Christian mystical tradition
 - relics, images, and memory
 - the sacraments and the means of grace
 - prophecy, speech, and the spiritual gifts
-- prayer and fasting
+- prayer, manifestation, positive confession and fasting
+- faith when the hoped-for deliverance never comes
 - meditation and contemplative silence
 - divine hiddenness and the dark night
 - practices drawn from other faiths
