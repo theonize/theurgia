@@ -24,6 +24,7 @@ const chapters = [
   },
   {
     kicker: "Chapter 1",
+    reflectionId: 1,
     title: "The Gospel Center",
     summary:
       "This chapter establishes Christ's finished work, union with Christ, Scripture, and the Spirit's ministry as the controlling center for every later topic.",
@@ -46,6 +47,7 @@ const chapters = [
   },
   {
     kicker: "Chapter 2",
+    reflectionId: 2,
     title: "Biblical Mysticism",
     summary:
       "A survey of how God draws near, from theophany and temple to incarnation and Pentecost, gives Christian mysticism a positive Biblical shape, then marks where it parts from occult mastery, spectacle, and forbidden divination.",
@@ -80,6 +82,35 @@ const chapters = [
   },
   {
     kicker: "Chapter 3",
+    reflectionId: "agency",
+    title: "The Image of God and the Powers of Man",
+    summary: "When a hungry family prays for bread and a neighbor brings a loaf, who fed them? Jesus teaches us to ask our Father for daily bread. James asks what good our blessing does a hungry neighbor if we send him away empty-handed. Both questions belong at the same table.",
+    didactic: [
+      "Genesis gives men and women work to do in a world already spoken into being. We receive a place, fellow creatures and a charge. The serpent finds a foothold in the distance between bearing God’s likeness and wanting his prerogatives. That temptation survives in the wish to make our word as final as his.",
+      "Imagine Bezalel looking at unworked gold and seeing how a lampstand might take shape. Exodus calls design and workmanship gifts of the Spirit. In the next chapter gold takes the shape of a calf. A vivid imagination and skilled hands can serve either worship or idolatry. Sin reaches even into our judgments about what deserves to be made.",
+      "Farmers sow, millers grind and bakers knead. The psalmist credits God with bringing bread from the earth. Theologians call the work of creatures secondary causation (see Westminster Confession 5.2–3). God gives creatures a real part in what happens. A baker who withholds the loaf cannot excuse himself by appealing to providence.",
+      "Christians sometimes call the skill we gladly receive from an unbelieving surgeon common grace. Conversion gives us no monopoly on human excellence. In Philippians the renewed mind learns what deserves attention, then practices it. God works even in our willing. A desire can therefore be an answer to prayer, though its intensity alone tells us little about its source.",
+      "Peter’s startling language about sharing in the divine nature leads straight into a list of things to practice, including self-control, endurance and brotherly affection. Paul prays for inward power so that ordinary saints together might grasp Christ’s love. Before asking whether I can move a mountain, I might ask what power it would take for me to love my enemy."
+    ],
+    questions: [
+      "What can I change by imagining a different future? What still requires another person’s free cooperation?",
+      "Where might someone else’s prayer for bread lay a claim on me?"
+    ],
+    interactions: [
+      "Trace one meal back through human choices, natural processes and gifts nobody at the table supplied."
+    ],
+    passages: [
+      "Genesis 1:26–28 and 3:4–7 (dominion and the temptation to be like God)",
+      "Exodus 31:1–11 and 32:1–6 (the tabernacle and the calf)",
+      "Psalm 104:14–15 and James 2:14–17 (bread and the hands that give it)",
+      "Philippians 2:12–13 and 4:8–9 (willing, attending and acting)",
+      "2 Peter 1:3–8 and Ephesians 3:14–21 (participation and power)"
+    ],
+    prompt: "Which ability do I most readily mistake for evidence of spiritual maturity?"
+  },
+  {
+    kicker: "Chapter 4",
+    reflectionId: 3,
     title: "The Christian Mystical Tradition",
     summary:
       "Before judging mysticism, the book listens to it, tracing how the Desert Fathers, Pseudo-Dionysius, the medieval contemplatives, Orthodox hesychasm, and the Reformed sense of the heart sought God, and where each tradition illumines or endangers Gospel faith.",
@@ -116,7 +147,8 @@ const chapters = [
     prompt: "Which voice from church history do you most want, or most fear, to learn from?",
   },
   {
-    kicker: "Chapter 4",
+    kicker: "Chapter 5",
+    reflectionId: 4,
     title: "Music and Formation",
     summary:
       "Music is treated as a formative gift that can serve worship, memory, lament, courage, and manipulation depending on its content and use.",
@@ -138,7 +170,8 @@ const chapters = [
     prompt: "Name one song that has formed you spiritually. What did it teach you to love?",
   },
   {
-    kicker: "Chapter 5",
+    kicker: "Chapter 6",
+    reflectionId: 5,
     title: "Relics and Memory",
     summary:
       "This chapter asks how Christians can honor embodied memory, including images and holy places, without assigning saving or mechanical power to objects.",
@@ -160,7 +193,8 @@ const chapters = [
     prompt: "What object, place, or memory has helped you remember God's faithfulness?",
   },
   {
-    kicker: "Chapter 6",
+    kicker: "Chapter 7",
+    reflectionId: 6,
     title: "Sacraments and the Means of Grace",
     summary:
       "Here the book faces its hardest case of grace through matter, asking how baptism and the Lord's Supper give Christ to faith without becoming machines that dispense him by mere performance.",
@@ -182,10 +216,14 @@ const chapters = [
     prompt: "What do you most hope is happening when you eat the bread and drink the cup?",
   },
   {
-    kicker: "Chapter 7",
+    kicker: "Chapter 8",
+    reflectionId: 7,
     title: "Prophecy and Speech",
     summary:
       "The book first honors the God-given weight of human speech to bless, confess, and tell the truth, then weighs prophecy, curse, and self-fulfilling words under Biblical tests of truth, love, and submission to God.",
+    didactic: [
+      "A vow creates an obligation. A cruel label can teach a child what to expect. Proverbs 18:21 gives us reason to fear the damage we can do with a tongue. Read Proverbs 23:6–8 through the end of the meal. The host’s private calculation belies his welcome. Neither proverb teaches that a thought materializes its object. And before borrowing the decree in Job 22:28, identify the speaker and read God’s verdict in Job 42:7.",
+    ],
     questions: [
       "What good has God given human words the power to do, and what can words never do?",
       "How does Biblical prophecy differ from positive thinking, prosperity claims, or fatalistic declaration?",
@@ -204,10 +242,14 @@ const chapters = [
     prompt: "What repeated words have shaped your expectations of God, yourself, or others?",
   },
   {
-    kicker: "Chapter 8",
+    kicker: "Chapter 9",
+    reflectionId: 8,
     title: "Spiritual Gifts and the Spirit's Power",
     summary:
       "Moving from prophecy to the wider gifts, the book considers tongues, healing, words of knowledge, and miracles as real works of the Spirit for building up the church, and weighs the cessationist and continuationist debate without quenching the Spirit or chasing spectacle.",
+    didactic: [
+      "Compare the command in Acts 3 with the use of Jesus’ name in Acts 19:13–16. What distinguishes an authorized messenger from someone copying his words? Read John 14:12–14 through the purpose Jesus gives for answering prayer, the glory of the Father in the Son.",
+    ],
     questions: [
       "What are spiritual gifts for, and how does love govern their use in the assembly?",
       "How should Christians weigh the cessationist and continuationist readings of tongues, healing, and prophecy?",
@@ -226,10 +268,14 @@ const chapters = [
     prompt: "Which spiritual gift do you most desire, and what do you want it for?",
   },
   {
-    kicker: "Chapter 9",
+    kicker: "Chapter 10",
+    reflectionId: 9,
     title: "Prayer and Petition",
     summary:
       "Prayer is framed as childlike communion with the Father through the Son by the Spirit, not a technique for forcing divine outcomes.",
+    didactic: [
+      "Read James 4:2–3 in both directions. We can neglect to ask and we can ask selfishly. In Matthew 18:15–20, follow the concern for a straying brother into the promise about agreement. Two voices in agreement still answer to the Lord gathered with them.",
+    ],
     questions: [
       "How do adoration, confession, thanksgiving, lament, intercession, and petition belong together?",
       "What does persistence in prayer mean without treating prayer as leverage?",
@@ -248,7 +294,38 @@ const chapters = [
     prompt: "Which part of prayer feels most difficult for you right now?",
   },
   {
-    kicker: "Chapter 10",
+    kicker: "Chapter 11",
+    reflectionId: "manifestation",
+    title: "Faith, Expectation and Manifestation",
+    summary: "Two women picture the day their estranged sons come home. Each sets a place at the table. One believes the picture will draw her son back. The other is trying to become ready to welcome him. What does each believe her hope can do?",
+    didactic: [
+      "Ask what someone means by manifesting. Rehearsing an apology may help me speak when the door opens. The Law of Attraction, associated with New Thought, makes a further claim that thoughts attract corresponding events. Some Word of Faith teachers give positive confession a similar role in securing health or wealth. The teachings differ about God. They converge wherever maintaining the right inner state is supposed to secure the desired event.",
+      "Give the hardest saying its full weight. In Mark 11 Jesus speaks of addressing a mountain and believing a request has already been granted. The disciples have just seen a fig tree wither around the account of Jesus confronting corruption in the temple. This is a scene of judgment and astonishing authority. Jesus directs their faith to God, calls the act prayer and asks what they will do about the person they have yet to forgive.",
+      "Now listen to the same teacher in the garden. He is certain of his Father’s power. He names the precise thing he wants, asks again and yields his will. If surrender spoiled a prayer, the Son would have prayed badly. Through the very cup he asked to be spared, he secured our welcome before the Father.",
+      "James says some lack because they never ask. He also says some ask to indulge their appetites. And when he wants the sick to take prayer seriously, he points to Elijah and the rain. Read 1 Kings 18:1 alongside 18:41–45. God announces rain before Elijah bends to the earth. A promise gives him reason to pray. It hardly makes prayer redundant.",
+      "In Romans 4 the one who summons what does not exist is God. Abraham faces the condition of his body and trusts a particular promise about a son. Try completing the sentence “God has promised me …” with a passage in context. Where has he promised this particular job, marriage or recovery? We are free to ask for much more than we can claim as promised.",
+      "John 15 places extravagant asking inside a life shaped by Jesus’ words and his command to love one another. Psalm 37:4 invites delight in the Lord. Read with Philippians 2:13, it gives us reason to consider whether God is shaping what we want. Even a holy desire for reconciliation leaves another human being with a decision to make.",
+      "Peter commands a man to walk, then asks the crowd why they credit his power or piety. A command can express delegated authority. Its grammar cannot confer that authority. Christians disagree over the present exercise of particular gifts. Paul gives all of us the same questions. Who distributes the gift? Whose good does it serve?"
+    ],
+    questions: [
+      "What does the mother have grounds to hope, to ask, to do and to promise?",
+      "What would count against the claim that a declaration caused an event? Who bears the blame if it fails?"
+    ],
+    interactions: [
+      "Write a desire four ways — as a prediction, a petition, a promise and a commitment to act. Underline what warrants each version."
+    ],
+    passages: [
+      "Mark 11:12–25 and 14:32–42 (the mountain and the cup)",
+      "Romans 4:16–22 (who calls things into existence?)",
+      "John 15:7–17 and 1 John 5:14–15 (abiding and asking)",
+      "James 4:1–3 and 5:13–18 (motives and effective prayer)",
+      "Acts 3:1–16 and 1 Corinthians 12:4–11 (authority and gifts)"
+    ],
+    prompt: "Where have I confused confidence in the Father with certainty about his next act?"
+  },
+  {
+    kicker: "Chapter 12",
+    reflectionId: 10,
     title: "Fasting and the Body",
     summary:
       "The book turns to the body as a place of discipleship, treating fasting, feasting, and Sabbath as ways the whole person seeks God, while refusing any view that earns merit or despises the flesh God made and will raise.",
@@ -270,10 +347,14 @@ const chapters = [
     prompt: "What does your body do when you are anxious for God to act, and what might fasting reorder?",
   },
   {
-    kicker: "Chapter 11",
+    kicker: "Chapter 13",
+    reflectionId: 11,
     title: "Meditation and Attention",
     summary:
       "Meditation is presented as Scripture-saturated attention that renews the mind, trains desire, and rests in God's presence.",
+    didactic: [
+      "Picture yourself listening patiently to a difficult colleague. Rehearsal can prepare your next sentence. It cannot decide the colleague’s response. Compare the attention of Philippians 4:8 with the practice required in verse 9.",
+    ],
     questions: [
       "How does Biblical meditation differ from emptying, escape, or self-deification?",
       "What role do silence, memorization, imagination, and attention play in discipleship?",
@@ -292,7 +373,8 @@ const chapters = [
     prompt: "What most often captures your attention away from God and neighbor?",
   },
   {
-    kicker: "Chapter 12",
+    kicker: "Chapter 14",
+    reflectionId: 12,
     title: "Contemplative Prayer and the Silence",
     summary:
       "Building on Scripture-filled meditation, the book weighs centering prayer, the Jesus Prayer, breath prayer, and the summons to silence, distinguishing rest in a God who has spoken from techniques that seek an empty or contentless union.",
@@ -314,10 +396,14 @@ const chapters = [
     prompt: "What happens in you when you try to be silent before God?",
   },
   {
-    kicker: "Chapter 13",
+    kicker: "Chapter 15",
+    reflectionId: 13,
     title: "Divine Hiddenness and the Dark Night",
     summary:
       "Against the demand for constant experience, the book honors the seasons when God seems absent, reading dryness, waiting, and the dark night as places where faith is purified rather than signs that something has gone wrong.",
+    didactic: [
+      "Read Psalm 88 aloud without supplying a happier ending. The speaker addresses God even when darkness is the last word. Leave room in worship for the person whose circumstances have yet to change.",
+    ],
     questions: [
       "How does Scripture portray the felt absence of God, and how do the saints pray through it?",
       "What distinguishes the dark night of purifying faith from the dullness of unrepented sin or despair?",
@@ -336,7 +422,35 @@ const chapters = [
     prompt: "Where has God felt absent, and what has kept you, or failed to keep you, holding on?",
   },
   {
-    kicker: "Chapter 14",
+    kicker: "Chapter 16",
+    reflectionId: "unfulfilled",
+    title: "The Mystery of Unfulfilled Faith",
+    summary: "Hebrews 11 tells us that some escaped the edge of the sword. A few lines later others died by it. The writer commends them all. What would happen to our testimony meetings if both groups could speak?",
+    didactic: [
+      "The title names the ache of the person still waiting. Hebrews locates the delay in the fulfillment of the promise. Some received particular promises in their lifetimes, yet the whole company awaits God’s purpose for them together. Those who refused release were looking toward a better resurrection. Faith has a future even at a graveside.",
+      "Acts 12 names James before it tells Peter’s prison story. Luke records the church praying earnestly for Peter and then struggling to believe the girl who says he is outside. He tells us too little about James to compare the prayers offered for the two men. We have no warrant to invent a deficit of faith to explain the difference.",
+      "Paul asks three times for relief. Christ answers him with sufficient grace. Paul can tell us what Christ said to him. I cannot borrow that authority to tell a bereaved parent why a child died. There are times when the most truthful words a visitor can offer are “I don’t know. May I stay?”",
+      "Romans 8 puts the groaning of our bodies beside the intercession of the Spirit. A frightened thought does not summon disaster. A patient may name pain, seek treatment and ask for healing in the same breath. When speech fails altogether, the Spirit’s ministry continues.",
+      "The crucified Jesus is the one Hebrews asks us to keep in view. His resurrection grounds a promise we can carry to every grave belonging to Christ. We may pray for recovery today without putting a date on the redemption of the body. Until then the church can keep showing up long after the public appeals for prayer have ended."
+    ],
+    questions: [
+      "Which stories of faith never get told in my church?",
+      "What can I promise a suffering friend on Christ’s authority, and what can I personally undertake this week?"
+    ],
+    interactions: [
+      "Rewrite “You would have recovered if you had believed” as a confession from the speaker, a prayer for the sufferer and an offer of practical help."
+    ],
+    passages: [
+      "Hebrews 11:32–40 and 12:1–3 (two outcomes, one commendation)",
+      "Acts 12:1–17 (James killed and Peter delivered)",
+      "2 Corinthians 12:7–10 (a repeated request and sustaining grace)",
+      "Romans 8:18–27, 31–39 (groaning, intercession and love)"
+    ],
+    prompt: "Whose unanswered prayer have I stopped carrying with them?"
+  },
+  {
+    kicker: "Chapter 17",
+    reflectionId: 14,
     title: "Practices from Other Faiths",
     summary:
       "The book asks how Christians should treat practices with non-Christian roots, from yoga and mindfulness to mantras and energy healing, discerning what may be received as common grace, what must be reformed, and what cannot be baptized.",
@@ -358,10 +472,14 @@ const chapters = [
     prompt: "Which practice from another tradition are you drawn to, and what does it promise you?",
   },
   {
-    kicker: "Chapter 15",
+    kicker: "Chapter 18",
+    reflectionId: 15,
     title: "Incantations and Power",
     summary:
       "Holding up faithful, trusting prayer as the contrast, this chapter confronts practices that use sacred words, sounds, or formulas as mechanisms of control rather than acts of faith.",
+    didactic: [
+      "Compare repeating a request in Gethsemane (Matthew 26:44) with the empty repetition Jesus warns against (Matthew 6:7). Ask what the speaker thinks repetition accomplishes. A single declaration can be an attempt at control, and a thousand cries for mercy can express dependence.",
+    ],
     questions: [
       "Why does Scripture forbid sorcery, divination, and manipulative spiritual power?",
       "How can Christian language be misused as an incantation?",
@@ -380,7 +498,8 @@ const chapters = [
     prompt: "Where do you see spiritual language used as a guarantee of control?",
   },
   {
-    kicker: "Chapter 16",
+    kicker: "Chapter 19",
+    reflectionId: 16,
     title: "Spiritual Warfare and Deliverance",
     summary:
       "The book confronts the reality of the demonic and the church's authority in Christ, charting a course between the denial that treats evil as mere metaphor and the obsession that sees a demon behind every struggle or turns deliverance into technique.",
@@ -402,11 +521,15 @@ const chapters = [
     prompt: "Where are you tempted either to ignore spiritual evil or to become preoccupied with it?",
   },
   {
-    kicker: "Chapter 17",
+    kicker: "Chapter 20",
+    reflectionId: 17,
     title: "A Rule of Discernment",
     tool: "discernment",
     summary:
       "The constructive close offers a portable rule for evaluating practices by Christ, Scripture, church accountability, love, humility, and fruit.",
+    didactic: [
+      "Ask the teacher to explain how the practice works. What part belongs to ordinary action, what depends on God’s free response, and what supposedly happens automatically? Ask how they explain a failure before trusting a success story.",
+    ],
     questions: [
       "Does this practice confess Jesus as Lord in substance, not merely vocabulary?",
       "Does it deepen repentance, faith, love, and obedience?",
@@ -426,6 +549,7 @@ const chapters = [
   },
   {
     kicker: "Appendices",
+    reflectionId: 18,
     title: "Tools for study and conversation",
     summary:
       "Appendices collect Scripture indexes, historical notes, pastoral conversation guides, music-review worksheets, and recommended next steps.",
@@ -487,7 +611,7 @@ function didacticNotes(chapter) {
 }
 
 function storageKey(index) {
-  return `theurgia-reflection-${index}`;
+  return `theurgia-reflection-${chapters[index].reflectionId ?? index}`;
 }
 
 function renderChapter(index) {
@@ -535,7 +659,7 @@ saveButton.addEventListener("click", () => {
   saveStatus.textContent = "Saved in this browser.";
 });
 
-// --- Discernment rubric (Chapter 17) ---
+// --- Discernment rubric (Chapter 20) ---
 
 const discernmentTool = document.querySelector("#discernment-tool");
 const discernmentPractice = document.querySelector("#discernment-practice");
@@ -573,7 +697,7 @@ const discernmentCriteria = [
   {
     id: "humility",
     label: "Humility",
-    question: "Does it foster humble dependence rather than the urge to control?",
+    question: "Does it foster humble dependence on God? Look for any claim that words or thoughts guarantee an outcome.",
   },
   {
     id: "fruit",
